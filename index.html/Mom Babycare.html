@@ -1,0 +1,1159 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Baby Product Website Mom and Babycare Page</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="text-dark fs-6 carousel">
+        <span>
+            <p class="text-center fw-bold autumn">Autumn winter 2025 is here! Dress your little one in soft, breathable
+                fabrics for ultimate comfort and style!</p>
+        </span>
+        <span>
+            <p class="text-center fw-bold percent">Get Rs.250 additional off an cart value of Rs:2999 and above</p>
+        </span>
+    </div>
+    <nav class="navbar navbar-expand-lg fw-bold fs-5 me-1">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="Home.html">
+                <img src="../Images/Nav Brand img.png" class="d-block p-0 m-0" alt="Brand image" width="90">
+            </a>
+            <form class="d-flex" role="search">
+                <input class="form-control me-2" type="search" placeholder="Search here" aria-label="Search" />
+            </form>
+            <div class="mic-container">
+                <input type="checkbox" id="mic-toggle" class="d-none">
+                <label for="mic-toggle" class="mic-label">
+                    <img src="../Images/Mic button.jpg" class="img-fluid mic-img" alt="Mic button" width="50">
+                    <button class="btn ask-btn">Ask Something</button>
+                </label>
+            </div>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 justify-content-end">
+                    <li class="nav-item">
+                        <a class="nav-link active text-danger" aria-current="page" href="Home.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="About.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="Contact.html">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="Forum.html">Forum</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="Parenting Classes.html">Parenting Classes</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Account
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#" data-bs-toggle="modal"
+                                    data-bs-target="#loginModal">Log In</a></li>
+                            <li><a class="dropdown-item" href="#" data-bs-toggle="modal"
+                                    data-bs-target="#registerModal">Register</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item position-relative">
+                        <a class="nav-link d-flex align-items-center" href="Cart.html">
+                            <span class="me-1">Cart</span>
+                            <i class="bi bi-cart-fill fs-5"></i>
+                            <!-- Badge -->
+                            <span
+                                class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+                                0
+                                <span class="visually-hidden">cart items</span>
+                            </span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- Login Modal -->
+    <div class="modal fade" id="loginModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="row g-0">
+                    <!-- Left image -->
+                    <div class="col-md-6 d-none d-md-block">
+                        <img src="../Images/Blogs 4.webp" class="img-fluid h-100 w-100 rounded-start" alt="Login image"
+                            style="object-fit: cover;">
+                    </div>
+                    <!-- Right form -->
+                    <div class="col-md-6">
+                        <div class="modal-header border-0">
+                            <h5 class="modal-title fw-bold">Login</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                        </div>
+                        <div class="modal-body">
+                            <form>
+                                <div class="mb-3">
+                                    <label for="loginEmail" class="form-label">Email</label>
+                                    <input type="email" id="loginEmail" class="form-control" placeholder="Enter email">
+                                </div>
+                                <div class="mb-3 position-relative">
+                                    <label for="loginPassword" class="form-label">Password</label>
+                                    <input type="password" id="loginPassword" class="form-control"
+                                        placeholder="Enter password">
+                                    <i class="bi bi-eye-slash position-absolute top-50 end-0 translate-middle-x me-3"
+                                        id="togglePassword" style="cursor: pointer;"></i>
+                                    <p class="text-end">Forget Password</p>
+                                </div>
+                                <div class="d-grid mb-3">
+                                    <button class="btn btn-warning fw-bold">Login</button>
+                                </div>
+                            </form>
+                            <p class="mt-3 text-center">Don't have an account? <a href="#" data-bs-toggle="modal"
+                                    data-bs-target="#registerModal" class="fw-bold">Register</a></p>
+                            <div class="text-center my-3 position-relative">
+                                <hr>
+                                <span class="bg-white px-2 position-absolute top-50 start-50 translate-middle">or</span>
+                            </div>
+                            <div class="d-grid gap-2">
+                                <button class="btn btn-outline-dark">Continue with
+                                    Google <i class="bi bi-google me-2"></i></button>
+                                <button class="btn btn-outline-primary">Continue
+                                    with Facebook <i class="bi bi-facebook me-2"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Register Modal -->
+    <div class="modal fade" id="registerModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content rounded-4 shadow-lg" style="overflow: visible" ;>
+                <div class="row g-0">
+                    <!-- Left image -->
+                    <div class="col-md-6 d-none d-md-block">
+                        <img src="../Images/About image.jpg" class="img-fluid h-100 w-100 rounded" alt="Login image"
+                            style="object-fit: cover;">
+                    </div>
+                    <!-- Right form -->
+                    <div class="col-md-6">
+                        <div class="modal-header border-0">
+                            <h5 class="modal-title fw-bold">Register</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                        </div>
+                        <div class="modal-body">
+                            <form>
+                                <div class="mb-3">
+                                    <label for="regName" class="form-label">Full Name</label>
+                                    <input type="text" id="regName" class="form-control" placeholder="Enter name">
+                                </div>
+                                <div class="mb-3">
+                                    <label for="regEmail" class="form-label">Email</label>
+                                    <input type="email" id="regEmail" class="form-control" placeholder="Enter email">
+                                </div>
+                                <div class="mb-3 position-relative">
+                                    <label for="regPassword" class="form-label">Password</label>
+                                    <input type="password" id="regPassword" class="form-control"
+                                        placeholder="Create password">
+                                    <i class="bi bi-eye-slash position-absolute top-50 end-0 translate-middle-x me-3"
+                                        id="toggleRegPassword" style="cursor: pointer;"></i>
+                                    <p class="text-end">Forget Password</p>
+                                </div>
+                                <div class="d-grid mb-3">
+                                    <button class="btn btn-success fw-bold">Register</button>
+                                </div>
+                            </form>
+                            <p class="mt-3 text-center">Already have an account? <a href="#" data-bs-toggle="modal"
+                                    data-bs-target="#loginModal" class="fw-bold">Log In</a></p>
+                            <div class="text-center my-3 position-relative">
+                                <hr>
+                                <span class="bg-white px-2 position-absolute top-50 start-50 translate-middle">or</span>
+                            </div>
+                            <div class="d-grid gap-2">
+                                <button class="btn btn-outline-dark">Continue with
+                                    Google <i class="bi bi-google me-2"></i></button>
+                                <button class="btn btn-outline-primary">Continue
+                                    with Facebook <i class="bi bi-facebook me-2"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <nav class="category-nav p-3">
+        <ul>
+            <li>
+                <!-- Checkbox toggle -->
+                <input type="checkbox" id="cat1">
+                <label for="cat1">All Categories <i class="fas fa-chevron-down arrow"></i>▼</label>
+                <div class="dropdown-menu">
+                    <div class="container text-start">
+                        <div class="row">
+                            <div class="col-md-4">
+                                <h5 class="text-start fw-bold mb-1 mt-1">New Baby clothing</h5>
+                                <p>New born onesies & rompers</p>
+                                <p>New born nightwear & sleepsuits</p>
+                                <p>New born baby sets & suits</p>
+                                <p>New born baby dresses & frocks</p>
+                                <p>New born baby leggings & shorts</p>
+                                <p>New born baby t-shirts</p>
+                                <p>New born caps, gloves & mittens</p>
+                                <p>New born inner wear</p>
+                                <p>New born baby jackets</p>
+                                <p>New born baby sweaters</p>
+                                <h5 class="text-start fw-bold mt-1 mb-1">Baby boys clothing</h5>
+                                <p>Baby boys t-shirts</p>
+                                <p>Baby boys shirts</p>
+                                <p>Baby boys jeans & trousers</p>
+                                <p>Baby boys shorts</p>
+                                <p>Baby boys innerwear & thermals</p>
+                                <p>Baby boys socks</p>
+                                <p>Baby boys sweat shirts & jackets</p>
+                                <p>Baby boys sweaters</p>
+                                <p>Baby boys swim wear</p>
+                                <p>Baby boys sets & suits</p>
+                                <h5 class="text-start fw-bold mt-1 mb-1">Baby girls clothing</h5>
+                                <p>Baby girls tops&t-shirts</p>
+                                <p>Baby girls dresses & frocks</p>
+                                <p>Baby girls jeans & trousers</p>
+                                <p>Baby girls leggings</p>
+                                <p>Baby girls shorts & skirts</p>
+                                <p>Baby girls sets & suits</p>
+                                <p>Baby girls socks</p>
+                                <p>Baby girls swim wear</p>
+                            </div>
+                            <div class="col-md-4">
+                                <h5 class="text-start fw-bold mt-1 mb-1">Baby Footwear</h5>
+                                <p>Baby booties</p>
+                                <h5 class="text-start fw-bold mt-1 mb-1">Kids Footwear</h5>
+                                <p>Kids casual shoes</p>
+                                <p>Kids sneakers & sports shoes</p>
+                                <p>Kids bellies</p>
+                                <p>Kids sandals</p>
+                                <p>Kids flip flops</p>
+                                <h5 class="text-start fw-bold mt-1 mb-1">Fashion Accessories</h5>
+                                <p>Kids bags</p>
+                                <p>Kids hair accessories</p>
+                                <p>Kids caps & gloves</p>
+                                <p>Kids scarfs</p>
+                                <h5 class="text-start fw-bold mt-1 mb-1">Baby hair care</h5>
+                                <p>Baby shampoo</p>
+                                <p>Baby Conditioner</p>
+                                <p>Baby hair oil</p>
+                                <h5 class="text-start fw-bold mt-1 mb-1">Baby grooming</h5>
+                                <p>Baby toothbrush & baby toothpaste</p>
+                                <p>Baby brush & comb</p>
+                                <p>Baby nail cutter & scissors</p>
+                                <h5 class="text-start fw-bold mt-1 mb-1">Diaper and toilet training</h5>
+                                <p>Diaper pants</p>
+                                <p>Diaper & nappy</p>
+                            </div>
+                            <div class="col-md-4">
+                                <h5 class="text-start fw-bold mt-2 mb-1">Breast Feeding</h5>
+                                <p>Electric breast pump</p>
+                                <p>Manual breast pump</p>
+                                <p>Feeding shawls</p>
+                                <p>Breast pads & nipple shields</p>
+                                <h5 class="text-start fw-bold mt-2 mb-1">Maternity Pillows</h5>
+                                <p>Feeding Pillows</p>
+                                <p>Pregnancy Pillows</p>
+                                <h5 class="text-start fw-bold mt-1 mb-1">Maternity clothing</h5>
+                                <p>Maternity lingerie</p>
+                                <p>Maternity bottom wear</p>
+                                <p>Maternity sleep wear</p>
+                                <p>Maternity tops</p>
+                                <h5 class="text-start fw-bold mt-1 mb-1">Diaper bags</h5>
+                                <p>Diaper bags</p>
+                                <h5 class="text-start fw-bold mt-1 mb-1">Bath accessories</h5>
+                                <p>Baby bath tub</p>
+                                <p>Baby bather & chair</p>
+                                <p>Baby bath sponge & bath caps</p>
+                                <p>Bath stands & box</p>
+                                <p>Baby quick dry sheet</p>
+                                <h5 class="text-start fw-bold mt-1 mb-1">Blankets, quits & wrap</h5>
+                                <p>Baby blankets swaddles</p>
+                            </div>
+                            <div class="col-md-4">
+                                <h5 class="text-start mt-2 mb-2 fw-bold">Maternity clothing</h5>
+                                <p>Stretch mark cream</p>
+                                <p>Maternity pads</p>
+                                <p>Disposable maternity panties</p>
+                                <h5 class="text-start mt-2 mb-2 fw-bold">Maternity clothing</h5>
+                                <p>Bibs & burp cloths</p>
+                                <p>Feeding bottles</p>
+                                <p>Muslins</p>
+                                <p>Soothers & pacifiers</p>
+                                <p>Teethers & nibbers</p>
+                                <p>Baby food storage & milk</p>
+                                <p>Baby sippers & cups</p>
+                                <p>Weaning plates & bowls</p>
+                                <p>Bottle warmer & sterilizer</p>
+                                <h5 class="text-start mt-2 mb-2 fw-bold">Baby feeding & Nursery essentials</h5>
+                                <p>Bibs & burp cloths</p>
+                                <p>Feeding bottles</p>
+                                <p>Muslins</p>
+                                <p>Soothers & pacifiers</p>
+                                <p>Teethers & nibbers</p>
+                                <p>Baby food storage & milk</p>
+                                <p>Baby sippers & cups</p>
+                                <p>Weaning plates & bowls</p>
+                                <p>Bottle warmer & sterilizer</p>
+                                <p>Kids water bottle & lunch box</p>
+                            </div>
+                            <div class="col-md-4">
+                                <h5 class="text-start mt-2 mb-2 fw-bold">Baby skincare</h5>
+                                <p>Baby body oil & baby</p>
+                                <p>Massage oil</p>
+                                <p>Baby body wash</p>
+                                <p>Baby cream & baby lotion</p>
+                                <p>Baby diaper rash cream</p>
+                                <p>Baby powder</p>
+                                <h5 class="text-start mt-2 mb-2 fw-bold">Healthy & Safety</h5>
+                                <p>Baby care equipments</p>
+                                <p>Detergent & cleansers</p>
+                                <p>Humidifiers & air purifiers</p>
+                                <p>Mosquito repellants</p>
+                                <p>Sanitisers & hand cleansing gels</p>
+                                <p>Thermometer</p>
+                                <h5 class="text-start mt-2 mb-2 fw-bold">Baby Bedding</h5>
+                                <p>Baby bedding sets</p>
+                                <p>Baby cot sheets & crib sheets</p>
+                                <p>Baby mattress</p>
+                                <p>Baby mosquito nets</p>
+                                <p>Baby pillows</p>
+                                <h5 class="text-start mt-2 mb-2 fw-bold">Baby furniture & Storage</h5>
+                                <p>Baby cots & cribs</p>
+                                <p>Travel baby bed</p>
+                                <p>Baby storage cabinets</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </li>
+
+            <li>
+                <!-- Hidden checkbox for dropdown toggle -->
+                <input type="checkbox" id="cat2">
+                <!-- Anchor for navigation -->
+                <a href="Baby fashion.html">Baby Fashion</a>
+                <!-- Label only for dropdown arrow -->
+                <label for="cat2"><i class="fas fa-chevron-down arrow"></i>▼</label>
+                <!-- Dropdown content -->
+                <div class="dropdown-menu">
+                    <div class="container text-start">
+                        <div class="row">
+                            <div class="col-md-4">
+                                <h6 class="fw-bold mb-2">New Baby clothing</h6>
+                                <p>New born onesies & rompers</p>
+                                <p>New born nightwear & Sleepsuits</p>
+                                <p>New born baby sets & suits</p>
+                                <p>New born baby dresses & frocks</p>
+                                <p>New born baby leggings & frocks</p>
+                                <p>New born baby t-shirts</p>
+                                <p>New born caps, gloves & mittens</p>
+                                <p>New born inner wear</p>
+                                <p>New born baby jackets</p>
+                                <p>New born baby sweaters</p>
+                            </div>
+                            <div class="col-md-4">
+                                <h6 class="fw-bold mb-2">Baby boys clothing</h6>
+                                <p>Baby boys t-shirts</p>
+                                <p>Baby boys shirts</p>
+                                <p>Baby boys jeans & trousers</p>
+                                <p>Baby boys shorts</p>
+                                <p>Baby boys innerwear & thermals</p>
+                                <p>Baby boys socks</p>
+                                <p>Baby boys sweat shirts & jackets</p>
+                                <p>Baby boys sweaters</p>
+                                <p>Baby boys swim wear</p>
+                                <p>Baby boys sets & suits</p>
+                            </div>
+                            <div class="col-md-4">
+                                <h6 class="fw-bold mb-2">Baby boys clothing</h6>
+                                <p>Baby boys t-shirts</p>
+                                <p>Baby boys shirts</p>
+                                <p>Baby boys jeans & trousers</p>
+                                <p>Baby boys shorts</p>
+                                <p>Baby boys innerwear & thermals</p>
+                                <p>Baby boys socks</p>
+                                <p>Baby boys sweat shirts & jackets</p>
+                                <p>Baby boys sweaters</p>
+                                <p>Baby boys swim wear</p>
+                                <p>Baby boys sets & suits</p>
+                            </div>
+                            <div class="col-md-4">
+                                <h6 class="fw-bold mb-2">Baby girls clothing</h6>
+                                <p>Baby boys t-shirts</p>
+                                <p>Baby boys shirts</p>
+                                <p>Baby boys jeans & trousers</p>
+                                <p>Baby boys shorts</p>
+                                <p>Baby boys innerwear & thermals</p>
+                                <p>Baby boys socks</p>
+                                <p>Baby boys sweat shirts & jackets</p>
+                                <p>Baby boys sweaters</p>
+                                <p>Baby boys swim wear</p>
+                                <p>Baby boys sets & suits</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </li>
+            <li><a href="Toys.html">Toys</a></li>
+            <li>
+                <!-- Hidden checkbox for dropdown toggle -->
+                <input type="checkbox" id="cat3">
+                <!-- Anchor for navigation -->
+                <a href="Footwear and Accessories.html">Footwear & Accessories</a>
+                <!-- Label only for dropdown arrow -->
+                <label for="cat3"><i class="fas fa-chevron-down arrow"></i>▼</label>
+                <!-- Dropdown content -->
+                <div class="dropdown-menu">
+                    <div class="container text-start">
+                        <div class="row">
+                            <div class="col-md-4">
+                                <h6 class="fw-bold mb-2">Baby Footwear</h6>
+                                <p>Baby Booties</p>
+                            </div>
+                            <div class="col-md-4">
+                                <h6 class="fw-bold mb-2">Kids Footwear</h6>
+                                <p>Kids casual shoes</p>
+                                <p>Kids sneakers & sports shoes</p>
+                                <p>Kids bellies</p>
+                                <p>Kids sandals</p>
+                                <p>Kids flip flops</p>
+                            </div>
+                            <div class="col-md-4">
+                                <h6 class="fw-bold mb-2">Fashion Accessories</h6>
+                                <p>Kids bags</p>
+                                <p>Kids hair accessories</p>
+                                <p>Kids caps & gloves</p>
+                                <p>Kids scarfs</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </li>
+            <li>
+                <!-- Hidden checkbox for dropdown toggle -->
+                <input type="checkbox" id="cat4">
+                <!-- Anchor for navigation -->
+                <a href="Mom Babycare.html">Moms & Babycare</a>
+                <!-- Label only for dropdown arrow -->
+                <label for="cat4"><i class="fas fa-chevron-down arrow"></i>▼</label>
+                <!-- Dropdown content -->
+                <div class="dropdown-menu">
+                    <div class="container text-start">
+                        <div class="row">
+                            <div class="col-md-4">
+                                <h5 class="text-start fw-bold mb-1 mt-1">Breast Feeding</h5>
+                                <p>Electric breast pump</p>
+                                <p>Manual breast pump</p>
+                                <p>Feeding shawls</p>
+                                <p>Breast pads & nipple shields</p>
+                                <h5 class="text-start fw-bold mt-1 mb-1">Maternity Pillows</h5>
+                                <p>Feeding Pillows</p>
+                                <p>Pregnancy Pillows</p>
+                                <h5 class="text-start fw-bold mt-1 mb-1">Maternity clothing</h5>
+                                <p>Maternity lingerie</p>
+                                <p>Maternity bottom wear</p>
+                                <p>Maternity sleep wear</p>
+                                <p>Maternity tops</p>
+                                <p>Maternity dresses</p>
+                                <h5 class="text-start fw-bold mt-1 mb-1">Diaper bags</h5>
+                                <p>Diaper bags</p>
+                            </div>
+                            <div class="col-md-4">
+                                <h5 class="text-start fw-bold mb-1 mt-1">Maternity clothing</h5>
+                                <p>Stretch mark cream</p>
+                                <p>Maternity pads</p>
+                                <p>Disposable maternity panties</p>
+                                <p>Maternity bed mats</p>
+                                <h5 class="text-start mt-2 mb-2 fw-bold">Maternity clothing</h5>
+                                <p>Bibs & burp cloths</p>
+                                <p>Feeding bottles</p>
+                                <p>Muslins</p>
+                                <p>Soothers & pacifiers</p>
+                                <p>Teethers & nibbers</p>
+                                <p>Baby food storage & milk</p>
+                                <p>Baby sippers & cups</p>
+                                <p>Weaning plates & bowls</p>
+                                <p>Bottle warmer & sterilizer</p>
+                            </div>
+                            <div class="col-md-4">
+                                <h5 class="text-start mt-2 mb-2 fw-bold">Baby feeding & Nursery essentials</h5>
+                                <p>Bibs & burp cloths</p>
+                                <p>Feeding bottles</p>
+                                <p>Muslins</p>
+                                <p>Soothers & pacifiers</p>
+                                <p>Teethers & nibbers</p>
+                                <p>Baby food storage & milk</p>
+                                <p>Baby sippers & cups</p>
+                                <p>Weaning plates & bowls</p>
+                                <p>Bottle warmer & sterilizer</p>
+                                <p>Kids water bottle & lunch box</p>
+                                <h5 class="text-start fw-bold mt-1 mb-1">Bath accessories</h5>
+                                <p>Baby bath tub</p>
+                                <p>Baby bather & chair</p>
+                                <p>Baby bath sponge & bath caps</p>
+                                <p>Bath stands & box</p>
+                                <p>Baby quick dry sheet</p>
+                            </div>
+                            <div class="col-md-4">
+                                <h5 class="text-start fw-bold mt-1 mb-1">Baby hair care</h5>
+                                <p>Baby shampoo</p>
+                                <p>Baby Conditioner</p>
+                                <p>Baby hair oil</p>
+                                <h5 class="text-start fw-bold mt-1 mb-1">Baby grooming</h5>
+                                <p>Baby toothbrush & baby toothpaste</p>
+                                <p>Baby brush & comb</p>
+                                <p>Baby nail cutter & scissors</p>
+                                <p>Cotton buds & pleats</p>
+                                <h5 class="text-start fw-bold mt-1 mb-1">Diaper and toilet training</h5>
+                                <p>Diaper pants</p>
+                                <p>Diaper & nappy accessories</p>
+                            </div>
+                            <div class="col-md-4">
+                                <h5 class="text-start mt-2 mb-2 fw-bold">Baby skincare</h5>
+                                <p>Baby body oil & baby</p>
+                                <p>Massage oil</p>
+                                <p>Baby body wash</p>
+                                <p>Baby cream & baby lotion</p>
+                                <p>Baby diaper rash cream</p>
+                                <p>Baby powder</p>
+                                <h5 class="text-start mt-2 mb-2 fw-bold">Healthy & Safety</h5>
+                                <p>Baby care equipments</p>
+                                <p>Detergent & cleansers</p>
+                                <p>Humidifiers & air purifiers</p>
+                                <p>Mosquito repellants</p>
+                                <p>Sanitisers & hand cleansing gels</p>
+                                <p>Thermometer</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </li>
+            <li>
+                <!-- Hidden checkbox for dropdown toggle -->
+                <input type="checkbox" id="cat5">
+                <!-- Anchor for navigation -->
+                <a href="Furniture Bedding.html">Furniture & Bedding</a>
+                <!-- Label only for dropdown arrow -->
+                <label for="cat5"><i class="fas fa-chevron-down arrow"></i>▼</label>
+                <!-- Dropdown content -->
+                <div class="dropdown-menu">
+                    <div class="container text-start">
+                        <div class="row">
+                            <div class="col-md-4">
+                                <h5 class="fw-bold mb-2">Baby Bedding</h5>
+                                <p>Baby bedding sets</p>
+                                <p>Baby cot sheets & crib sheets</p>
+                                <p>Baby matteress</p>
+                                <p>Baby pillows</p>
+                            </div>
+                            <div class="col-md-4">
+                                <h5 class="fw-bold mb-2">Baby furniture & storage</h5>
+                                <p>Baby cots & cribs</p>
+                                <p>Travel baby bed</p>
+                                <p>Baby storage cabinets</p>
+                            </div>
+                            <div class="col-md-4">
+                                <h5 class="text-start fw-bold mt-1 mb-1">Blankets, quits & wrap</h5>
+                                <p>Baby blankets swaddles</p>
+                                <p>Baby quilt & comforters sleeping bags</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </li>
+            <li><a href="Rental Services.html">Rental Services</a></li>
+            <li><a href="#">Offers</a></li>
+        </ul>
+    </nav>
+
+    <p class="lead ms-4 fs-6">
+        <a href="Home.html" class="text-decoration-none">Home</a> / Mom and Babycare
+    </p>
+
+    <div class="container-fluid my-4">
+        <div class="row px-5 py-5">
+            <!-- Sidebar Filter -->
+            <div class="col-md-3 px-2">
+                <div class="border rounded p-4 border-2 border-dark">
+                    <h4 class="fw-bold mb-3 text-start">Filter</h4>
+
+                    <!-- Age -->
+                    <h5 class="fw-bold">Gender</h5>
+                    <div class="form-check">
+                        <input class="form-check-input fs-5 border-dark" type="checkbox" id="gender1">
+                        <label class="form-check-label" for="gender1">Boy</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input fs-5 border-dark" type="checkbox" id="gender2">
+                        <label class="form-check-label" for="gender2">Girl</label>
+                    </div>
+
+                    <!-- Group -->
+                    <h5 class="fw-bold mt-3 mb-3">Age group</h5>
+                    <div class="form-check">
+                        <input class="form-check-input fs-5 border-dark" type="checkbox" id="age group1">
+                        <label class="form-check-label" for="age group1">0-6 months</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input fs-5 border-dark" type="checkbox" id="age group2">
+                        <label class="form-check-label" for="age group2">7-12 months</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input fs-5 border-dark" type="checkbox" id="age group3">
+                        <label class="form-check-label" for="age group3">Kids</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input fs-5 border-dark" type="checkbox" id="age group4">
+                        <label class="form-check-label" for="age group4">Adults</label>
+                    </div>
+
+                    <!-- Brands -->
+                    <div class="border border-1 rounded p-2 border-dark mt-3" style="max-width: 300px;">
+                        <h5 class="fw-bold mt-1 mb-3">Brands</h5>
+                        <div class="scroll-brands">
+                            <div class="form-check">
+                                <input class="form-check-input fs-5 border-dark" type="checkbox" id="brand1">
+                                <label class="form-check-label" for="brand1">Babyhug</label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input fs-5 border-dark" type="checkbox" id="brand2">
+                                <label class="form-check-label" for="brand2">Babyoye</label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input fs-5 border-dark" type="checkbox" id="brand3">
+                                <label class="form-check-label" for="brand3">Kookie Kids</label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input fs-5 border-dark" type="checkbox" id="brand4">
+                                <label class="form-check-label" for="brand4">Carter's</label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input fs-5 border-dark" type="checkbox" id="brand5">
+                                <label class="form-check-label" for="brand5">Dapper Dudes</label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input fs-5 border-dark" type="checkbox" id="brand6">
+                                <label class="form-check-label" for="brand6">Honeyhap</label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input fs-5 border-dark" type="checkbox" id="brand7">
+                                <label class="form-check-label" for="brand7">Kiwi</label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input fs-5 border-dark" type="checkbox" id="brand8">
+                                <label class="form-check-label" for="brand8">Pampers</label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input fs-5 border-dark" type="checkbox" id="brand9">
+                                <label class="form-check-label" for="brand9">Plum Tree</label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input fs-5 border-dark" type="checkbox" id="brand10">
+                                <label class="form-check-label" for="brand10">Ratnas</label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input fs-5 border-dark" type="checkbox" id="brand11">
+                                <label class="form-check-label" for="brand11">Tango</label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input fs-5 border-dark" type="checkbox" id="brand12">
+                                <label class="form-check-label" for="brand12">UCB</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Colors -->
+                    <div class="border border-1 rounded p-2 border-dark mt-3" style="max-width: 300px;">
+                        <h5 class="fw-bold mt-1 mb-3">Colors</h5>
+                        <div class="scroll-colors">
+                            <div class="form-check d-flex align-items-center">
+                                <input class="form-check-input fs-5 border-dark" type="checkbox" id="color1">
+                                <span class="color-circle bg-primary"></span>
+                                <label class="form-check-label ms-2" for="color1">Blue</label>
+                            </div>
+                            <div class="form-check d-flex align-items-center">
+                                <input class="form-check-input fs-5 border-dark" type="checkbox" id="color2">
+                                <span class="color-circle bg-white border"></span>
+                                <label class="form-check-label ms-2" for="color2">White</label>
+                            </div>
+                            <div class="form-check d-flex align-items-center">
+                                <input class="form-check-input fs-5 border-dark" type="checkbox" id="color3">
+                                <span class="color-circle bg-danger"></span>
+                                <label class="form-check-label ms-2" for="color3">Red</label>
+                            </div>
+                            <div class="form-check d-flex align-items-center">
+                                <input class="form-check-input fs-5 border-dark" type="checkbox" id="color4">
+                                <span class="color-circle multicolor"></span>
+                                <label class="form-check-label ms-2" for="color4">Multicolor</label>
+                            </div>
+                            <div class="form-check d-flex align-items-center">
+                                <input class="form-check-input fs-5 border-dark" type="checkbox" id="color5">
+                                <span class="color-circle bg-warning"></span>
+                                <label class="form-check-label ms-2" for="color5">Yellow</label>
+                            </div>
+                            <div class="form-check d-flex align-items-center">
+                                <input class="form-check-input fs-5 border-dark" type="checkbox" id="color6">
+                                <span class="color-circle bg-success"></span>
+                                <label class="form-check-label ms-2" for="color6">Green</label>
+                            </div>
+                            <div class="form-check d-flex align-items-center">
+                                <input class="form-check-input fs-5 border-dark" type="checkbox" id="color7">
+                                <span class="color-circle" style="background-color: orange;"></span>
+                                <label class="form-check-label ms-2" for="color7">Orange</label>
+                            </div>
+                            <div class="form-check d-flex align-items-center">
+                                <input class="form-check-input fs-5 border-dark" type="checkbox" id="color8">
+                                <span class="color-circle bg-pink"></span>
+                                <label class="form-check-label ms-2" for="color8">Pink</label>
+                            </div>
+                            <div class="form-check d-flex align-items-center">
+                                <input class="form-check-input fs-5 border-dark" type="checkbox" id="color9">
+                                <span class="color-circle" style="background-color: brown;"></span>
+                                <label class="form-check-label ms-2" for="color9">Brown</label>
+                            </div>
+                            <div class="form-check d-flex align-items-center">
+                                <input class="form-check-input fs-5 border-dark" type="checkbox" id="color10">
+                                <span class="color-circle" style="background-color: skyblue;"></span>
+                                <label class="form-check-label ms-2" for="color10">Skyblue</label>
+                            </div>
+                            <div class="form-check d-flex align-items-center">
+                                <input class="form-check-input fs-5 border-dark" type="checkbox" id="color11">
+                                <span class="color-circle" style="background-color: peachpuff;"></span>
+                                <label class="form-check-label ms-2" for="color11">Peach</label>
+                            </div>
+                            <div class="form-check d-flex align-items-center">
+                                <input class="form-check-input fs-5 border-dark" type="checkbox" id="color12">
+                                <span class="color-circle" style="background-color: navy;"></span>
+                                <label class="form-check-label ms-2" for="color12">Navy Blue</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Discounts -->
+                    <h5 class="fw-bold mt-3 mb-2">Discount</h5>
+                    <div class="form-check">
+                        <input class="form-check-input fs-5 border-dark" type="checkbox" id="discount1">
+                        <label class="form-check-label" for="discount1">Upto 10%</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input fs-5 border-dark" type="checkbox" id="discount2">
+                        <label class="form-check-label" for="discount2">10%-20%</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input fs-5 border-dark" type="checkbox" id="discount3">
+                        <label class="form-check-label" for="discount3">20%-30%</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input fs-5 border-dark" type="checkbox" id="discount4">
+                        <label class="form-check-label" for="discount4">30%-40%</label>
+                    </div>
+
+                    <!-- Prices -->
+                    <h5 class="fw-bold mt-3 mb-2">Price</h5>
+                    <div class="form-check">
+                        <input class="form-check-input fs-5 border-dark" type="checkbox" id="price1">
+                        <label class="form-check-label" for="price1">&#8377; 0-250</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input fs-5 border-dark" type="checkbox" id="price2">
+                        <label class="form-check-label" for="price2">&#8377; 250-1000</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input fs-5 border-dark" type="checkbox" id="price3">
+                        <label class="form-check-label" for="price3">&#8377; 1000-3000</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input fs-5 border-dark" type="checkbox" id="price4">
+                        <label class="form-check-label" for="price4">&#8377; 3000-5000</label>
+                    </div>
+
+                    <!-- Curated Collection -->
+                    <h5 class="fw-bold mt-3 mb-2">Curated Collection</h5>
+                    <div class="form-check">
+                        <input class="form-check-input fs-5 border-dark" type="checkbox" id="curated collection1">
+                        <label class="form-check-label" for="curated collection1">Trending now</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input fs-5 border-dark" type="checkbox" id="curated collection2">
+                        <label class="form-check-label" for="curated collection2">Fast moving</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input fs-5 border-dark" type="checkbox" id="curated collection3">
+                        <label class="form-check-label" for="curated collection3">Extra warm</label>
+                    </div>
+
+                    <!-- Premium -->
+                    <h5 class="fw-bold mt-3 mb-2">Premium</h5>
+                    <div class="form-check">
+                        <input class="form-check-input fs-5 border-dark" type="checkbox" id="premium">
+                        <label class="form-check-label" for="premium">Show premium products</label>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Baby Fashion + Sort By + Products (Right Column) -->
+            <div class="col-md-9">
+                <!-- Remove extra px-3, use row with g-0 to align with cards -->
+                <div class="row g-0 mb-3 align-items-center">
+                    <div class="col d-flex justify-content-start">
+                        <h5 class="fw-bold mb-0 border-bottom border-2 border-dark">Baby Fashion</h5>
+                    </div>
+                    <div class="col d-flex justify-content-end align-items-center">
+                        <h5 class="fw-bold mb-0 me-2">Sort by:</h5>
+                        <form class="d-inline-block">
+                            <select class="form-select border-dark">
+                                <option class="fs-6">New Arrival</option>
+                                <option class="fs-6">Top selling</option>
+                                <option class="fs-6">Price: (low-high)</option>
+                                <option class="fs-6">Price: (high-low)</option>
+                                <option class="fs-6">Offers</option>
+                            </select>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Product Cards (3 per row inside col-md-9) -->
+                <div class="row g-4 mb-3">
+                    <div class="col-md-4">
+                        <div class="card position-relative h-100" style="width: 20rem;">
+                            <div class="position-relative">
+                                <img src="../Images/Care 1.png" class="card-img-top object-fit-contain"
+                                    alt="Babycare image">
+                                <!-- Heart -->
+                                <input type="checkbox" id="like1" class="d-none">
+                                <label for="like1" class="heart-icon position-absolute bottom-0 end-0 m-2">
+                                    <i class="bi bi-heart"></i>
+                                    <i class="bi bi-heart-fill text-danger"></i>
+                                </label>
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title text-start mb-1">Abracadabra Face Washers-D for Dino - pack of 5
+                                    Multicolor Rolled one</h5>
+                                <p class="card-text text-start mb-0">Price: &#8377; 1,499</p>
+                                <p class="card-text text-start mb-4">Age: 0-12m, 3-4y, 4-5</p>
+
+                                <div class="d-flex align-items-between justify-content-between">
+                                    <a href="#" class="btn btn-warning fw-bold px-3">Buy Now</a>
+                                    <a href="#" class="btn btn-warning fw-bold">Add to Cart</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card position-relative h-100" style="width: 20rem;">
+                            <div class="position-relative">
+                                <img src="../Images/Care 2.png" class="card-img-top object-fit-contain"
+                                    alt="Babycare image">
+                                <!-- Heart -->
+                                <input type="checkbox" id="like1" class="d-none">
+                                <label for="like1" class="heart-icon position-absolute bottom-0 end-0 m-2">
+                                    <i class="bi bi-heart"></i>
+                                    <i class="bi bi-heart-fill text-danger"></i>
+                                </label>
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title text-start mb-1">99% Pure Water Baby Wipes with Lid- Fragrance
+                                    Free, Paraben Free</h5>
+                                <p class="card-text text-start mb-0">Price: &#8377; 129</p>
+                                <p class="card-text text-start mb-4">Age: 0-12m, 3-4y, 4-5</p>
+
+                                <div class="d-flex align-items-between justify-content-between">
+                                    <a href="#" class="btn btn-warning fw-bold px-3">Buy Now</a>
+                                    <a href="#" class="btn btn-warning fw-bold">Add to Cart</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card position-relative h-100" style="width: 20rem;">
+                            <div class="position-relative">
+                                <img src="../Images/Care 3.png" class="card-img-top object-fit-contain"
+                                    alt="Babycare image">
+                                <!-- Heart -->
+                                <input type="checkbox" id="like1" class="d-none">
+                                <label for="like1" class="heart-icon position-absolute bottom-0 end-0 m-2">
+                                    <i class="bi bi-heart"></i>
+                                    <i class="bi bi-heart-fill text-danger"></i>
+                                </label>
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title text-start mb-1">Mothercare All We Know Baby Shampoo 300ml -
+                                    Orange Flavor</h5>
+                                <p class="card-text text-start mb-0">Price: &#8377; 490</p>
+                                <p class="card-text text-start mb-4">Age: 0-12m, 3-4y, 4-5</p>
+
+                                <div class="d-flex align-items-between justify-content-between">
+                                    <a href="#" class="btn btn-warning fw-bold px-3">Buy Now</a>
+                                    <a href="#" class="btn btn-warning fw-bold">Add to Cart</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row g-4 mb-3">
+                    <div class="col-md-4">
+                        <div class="card position-relative" style="width: 20rem;">
+                            <div class="position-relative">
+                                <img src="../Images/Care 4.png" class="card-img-top object-fit-contain"
+                                    alt="Babycare image">
+                                <!-- Heart -->
+                                <input type="checkbox" id="like1" class="d-none">
+                                <label for="like1" class="heart-icon position-absolute bottom-0 end-0 m-2">
+                                    <i class="bi bi-heart"></i>
+                                    <i class="bi bi-heart-fill text-danger"></i>
+                                </label>
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title text-start mb-1">Skip Hop Moby Smart Sling 3 Stage Tub - Blue For
+                                </h5>
+                                <p class="card-text text-start mb-0">Price: &#8377; 4,439</p>
+                                <p class="card-text text-start mb-4">Age: 0-12m, 3-4y, 4-5</p>
+
+                                <div class="d-flex align-items-between justify-content-between">
+                                    <a href="#" class="btn btn-warning fw-bold px-3">Buy Now</a>
+                                    <a href="#" class="btn btn-warning fw-bold">Add to Cart</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card position-relative" style="width: 20rem;">
+                            <div class="position-relative">
+                                <img src="../Images/Care 5.png" class="card-img-top object-fit-contain"
+                                    alt="Babycare image">
+                                <!-- Heart -->
+                                <input type="checkbox" id="like1" class="d-none">
+                                <label for="like1" class="heart-icon position-absolute bottom-0 end-0 m-2">
+                                    <i class="bi bi-heart"></i>
+                                    <i class="bi bi-heart-fill text-danger"></i>
+                                </label>
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title text-start mb-1">Mothercare Boys Potty Pack of 3 multicolor</h5>
+                                <p class="card-text text-start mb-0">Price: &#8377; 1,299</p>
+                                <p class="card-text text-start mb-4">Age: 0-12m, 3-4y, 4-5</p>
+
+                                <div class="d-flex align-items-between justify-content-between">
+                                    <a href="#" class="btn btn-warning fw-bold px-3">Buy Now</a>
+                                    <a href="#" class="btn btn-warning fw-bold">Add to Cart</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card position-relative" style="width: 20rem;">
+                            <div class="position-relative">
+                                <img src="../Images/Care 6.png" class="card-img-top object-fit-contain"
+                                    alt="Babycare image">
+                                <!-- Heart -->
+                                <input type="checkbox" id="like1" class="d-none">
+                                <label for="like1" class="heart-icon position-absolute bottom-0 end-0 m-2">
+                                    <i class="bi bi-heart"></i>
+                                    <i class="bi bi-heart-fill text-danger"></i>
+                                </label>
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title text-start mb-1">Rocket Diaper Changing Mat Waterproof -
+                                    Multicolor</h5>
+                                <p class="card-text text-start mb-0">Price: &#8377; 799</p>
+                                <p class="card-text text-start mb-4">Age: 0-12m, 3-4y, 4-5</p>
+
+                                <div class="d-flex align-items-between justify-content-between">
+                                    <a href="#" class="btn btn-warning fw-bold px-3">Buy Now</a>
+                                    <a href="#" class="btn btn-warning fw-bold">Add to Cart</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="card position-relative" style="width: 20rem;">
+                            <div class="position-relative">
+                                <img src="../Images/Care 7.jpg" class="card-img-top object-fit-contain"
+                                    alt="Babycare image">
+                                <!-- Heart -->
+                                <input type="checkbox" id="like1" class="d-none">
+                                <label for="like1" class="heart-icon position-absolute bottom-0 end-0 m-2">
+                                    <i class="bi bi-heart"></i>
+                                    <i class="bi bi-heart-fill text-danger"></i>
+                                </label>
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title text-start mb-1">Maternity Wedge Pillow - Dark Blue | Soft yet
+                                    Firm</h5>
+                                <p class="card-text text-start mb-5">Price: &#8377; 599</p>
+
+                                <div class="d-flex align-items-between justify-content-between">
+                                    <a href="#" class="btn btn-warning fw-bold px-3">Buy Now</a>
+                                    <a href="#" class="btn btn-warning fw-bold">Add to Cart</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card position-relative" style="width: 20rem;">
+                            <div class="position-relative">
+                                <img src="../Images/Care 8.jpg" class="card-img-top object-fit-contain"
+                                    alt="Babycare image">
+                                <!-- Heart -->
+                                <input type="checkbox" id="like1" class="d-none">
+                                <label for="like1" class="heart-icon position-absolute bottom-0 end-0 m-2">
+                                    <i class="bi bi-heart"></i>
+                                    <i class="bi bi-heart-fill text-danger"></i>
+                                </label>
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title text-start mb-1">Natural Feeling Fast Flow Feeding Bottle-300 ml
+                                </h5>
+                                <p class="card-text text-start mb-0">Price: &#8377; 4,1199</p>
+                                <p class="card-text text-start mb-4">Age: 0-12m, 3-4y, 4-5</p>
+                                <div class="d-flex align-items-between justify-content-between">
+                                    <a href="#" class="btn btn-warning fw-bold px-3">Buy Now</a>
+                                    <a href="#" class="btn btn-warning fw-bold">Add to Cart</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card position-relative" style="width: 20rem;">
+                            <div class="position-relative">
+                                <img src="../Images/Care 9.jpg" class="card-img-top object-fit-contain"
+                                    alt="Babycare image">
+                                <!-- Heart -->
+                                <input type="checkbox" id="like1" class="d-none">
+                                <label for="like1" class="heart-icon position-absolute bottom-0 end-0 m-2">
+                                    <i class="bi bi-heart"></i>
+                                    <i class="bi bi-heart-fill text-danger"></i>
+                                </label>
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title text-start mb-1">Babyhug Sterilizable Steel Feeding Bottle - 410ml
+                                </h5>
+                                <p class="card-text text-start mb-0">Price: &#8377; 620</p>
+                                <p class="card-text text-start mb-4">Age: 0-12m, 3-4y, 4-5</p>
+                                <div class="d-flex align-items-between justify-content-between">
+                                    <a href="#" class="btn btn-warning fw-bold px-3">Buy Now</a>
+                                    <a href="#" class="btn btn-warning fw-bold">Add to Cart</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="d-flex justify-content-end align-items-center">
+            <h6 class="fw-bold mb-0 me-2">Page:</h6>
+            <div class="d-flex gap-2">
+                <p class="mb-0 text-center bg-pink text-white fw-bold"
+                    style="width: 35px; height: 35px; display: flex; align-items: center; justify-content: center;">
+                    1</p>
+                <p class="mb-0 text-center"
+                    style="width: 35px; height: 35px; display: flex; align-items: center; justify-content: center;">
+                    2</p>
+                <p class="mb-0 text-center"
+                    style="width: 35px; height: 35px; display: flex; align-items: center; justify-content: center;">
+                    3</p>
+                <p class="mb-0 text-center"
+                    style="width: 35px; height: 35px; display: flex; align-items: center; justify-content: center;">
+                    ........</p>
+                <p class="mb-0 text-center"
+                    style="width: 35px; height: 35px; display: flex; align-items: center; justify-content: center;">
+                    10</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="pink">
+        <footer class="mt-5 py-5">
+            <div class="container text-center">
+                <div class="row">
+                    <div class="col fw-bold text-start mt-3">
+                        <img src="../Images/Nav Brand img.png" class="img-fluid" alt="Brand image" width="150">
+                        <p class="mb-1 mt-1">4th street, pallavaram</p>
+                        <p class="mb-1">Near bus stand</p>
+                        <p class="mb-3">Madurai-234567</p>
+                    </div>
+                    <div class="col text-start mt-5 fw-bold">
+                        <h5 class="mb-3 fw-bold">Top Categories</h5>
+                        <p class="mb-1">Baby Fashion</p>
+                        <p class="mb-1">Toys</p>
+                        <p class="mb-1">Footwear & Accessories</p>
+                        <p class="mb-1">Moms & Baby care</p>
+                        <p class="mb-1">Furniture & Bedding</p>
+                        <p class="mb-1">Rental services</p>
+                    </div>
+                    <div class="col text-start mt-5 fw-bold">
+                        <h5 class="mb-3 fw-bold">Customer support</h5>
+                        <p class="mb-1">Help & contact us</p>
+                        <p class="mb-1">Delivery information</p>
+                        <p class="mb-1">Track your order</p>
+                        <p class="mb-1">Returns & exchange</p>
+                        <p class="mb-1">Promotion Terms & conditions</p>
+                        <p class="mb-1">Terms & Conditions</p>
+                    </div>
+                    <div class="col text-start mt-5 fw-bold">
+                        <h5 class="mb-3 fw-bold">Useful Links</h5>
+                        <p class="mb-1">Store finder</p>
+                        <p class="mb-1">Sitemap</p>
+                        <p class="mb-1">Fees and Payment policy</p>
+                    </div>
+                    <div class="col text-start mt-5 fw-bold">
+                        <h5 class="mb-3 fw-bold">About BabyZone</h5>
+                        <p class="mb-1">Privacy Policy</p>
+                        <p class="mb-1">Terms & conditions</p>
+                    </div>
+                    <div class="col text-start mt-5 fw-bold">
+                        <h5 class="mb-3 fw-bold">Social Media</h5>
+                        <i class="bi bi-facebook fs-2"></i> <i class="bi bi-instagram fs-2"></i> <i
+                            class="bi bi-twitter fs-2"></i> <i class="bi bi-youtube fs-2"></i>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+</body>
+
+</html>
