@@ -19,14 +19,14 @@
     <div class="text-dark fs-6 carousel">
         <span>
             <p class="text-center fw-bold autumn">Autumn winter 2025 is here! Dress your little one in soft, breathable
-                fabrics for ultimate comfort and style!</p>
+                fabrics for ultimate comfort!</p>
         </span>
         <span>
             <p class="text-center fw-bold percent">Get Rs.250 additional off an cart value of Rs:2999 and above</p>
         </span>
     </div>
-    <nav class="navbar navbar-expand-lg fw-bold fs-5 me-1">
-        <div class="container-fluid">
+    <nav class="navbar navbar-expand-lg fw-bold fs-5 me-1 d-flex justify-content-between">
+        <div class="container d-flex justify-content-between align-items-center">
             <a class="navbar-brand" href="Home.html">
                 <img src="../Images/Nav Brand img.png" class="d-block p-0 m-0" alt="Brand image" width="90">
             </a>
@@ -95,12 +95,12 @@
     <!-- Login Modal -->
     <div class="modal fade" id="loginModal" tabindex="-1" aria-hidden="true">
         <div class="modal-dialog modal-lg modal-dialog-centered">
-            <div class="modal-content">
-                <div class="row g-0">
+            <div class="modal-content" style="background-color: plum;">
+                <div class="row g-2 p-3">
                     <!-- Left image -->
                     <div class="col-md-6 d-none d-md-block">
-                        <img src="../Images/Blogs 4.webp" class="img-fluid h-100 w-100 rounded-start" alt="Login image"
-                            style="object-fit: cover;">
+                        <img src="../Images/Blogs 4.webp" class="img-fluid h-100 w-100 rounded" alt="Login image"
+                            style="object-fit: contain;">
                     </div>
                     <!-- Right form -->
                     <div class="col-md-6">
@@ -148,12 +148,12 @@
     <!-- Register Modal -->
     <div class="modal fade" id="registerModal" tabindex="-1" aria-hidden="true">
         <div class="modal-dialog modal-lg modal-dialog-centered">
-            <div class="modal-content rounded-4 shadow-lg" style="overflow: visible" ;>
-                <div class="row g-0">
+            <div class="modal-content rounded-4 shadow-lg" style="overflow: visible; background-color: plum;">
+                <div class="row g-2 p-3">
                     <!-- Left image -->
                     <div class="col-md-6 d-none d-md-block">
                         <img src="../Images/About image.jpg" class="img-fluid h-100 w-100 rounded" alt="Login image"
-                            style="object-fit: cover;">
+                            style="object-fit: contain;">
                     </div>
                     <!-- Right form -->
                     <div class="col-md-6">
@@ -604,7 +604,7 @@
                 <img src="../Images/Blue Shirt.png" class="img-fluid main-img first" alt="Blue Shirt image">
                 <img src="../Images/Blue Shirt Zoom.png" class="img-fluid main-img second" alt="Blue Shirt image">
             </div>
-            <div class="col text-start">
+            <div class="col-md-7 text-start">
                 <h4 class="fw-bold">Mothercare Junior Boys Game Day Everley Striped Polo Shirt-Blue</h4>
                 <p class="fw-bold mt-3 mb-0">MRP: &#8377;1,699</p>
                 <p class="mb-4">Price inclusive of all taxes</p>
@@ -616,13 +616,13 @@
                 </div>
                 <h5 class="text-start mb-3 fw-bold">Age Group</h5>
                 <div class="row mb-3 d-flex justify-content-around">
-                    <div class="col-md-3 border border-1 text-center p-3 rounded border-dark hover-box">
+                    <div class="col-md-2 border border-1 text-center p-3 rounded border-dark hover-box">
                         0-12m
                     </div>
-                    <div class="col-md-3 border border-1 text-center p-3 rounded border-dark hover-box">
+                    <div class="col-md-2 border border-1 text-center p-3 rounded border-dark hover-box">
                         3-4y
                     </div>
-                    <div class="col-md-3 border border-1 text-center p-3 rounded border-dark hover-box">
+                    <div class="col-md-2 border border-1 text-center p-3 rounded border-dark hover-box">
                         4-5y
                     </div>
                 </div>
@@ -634,16 +634,16 @@
                         <input type="number" class="form-control text-center fw-bold" value="1" min="1">
                     </div>
                 </div>
-                <div class="d-flex justify-content-around mt-4 gap-3 mb-4">
-                    <a href="Cart.html" class="btn btn-warning btn-lg px-5 fw-bold flex-fill">Add to Cart</a>
-                    <a href="Checkout.html" class="btn btn-warning btn-lg px-5 fw-bold flex-fill">Buy Now</a>
+                <div class="d-flex justify-content-around mt-4 gap-3 mb-4 w-50">
+                    <a href="Cart.html" class="btn btn-warning fw-bold flex-fill">Add to Cart</a>
+                    <a href="Checkout.html" class="btn btn-warning fw-bold flex-fill">Buy Now</a>
                 </div>
                 <h5 class="text-start fw-bold mt-4 mb-4">Check Pincode</h5>
                 <div class="row">
-                    <div class="col-md-6">
+                    <div class="col-md-3">
                         <input type="text" class="form-control" placeholder="Enter Pincode">
                     </div>
-                    <div class="col-md-6">
+                    <div class="col-md-3">
                         <button type="button" class="btn btn-warning fw-bold w-100 fs-5" data-bs-toggle="modal"
                             data-bs-target="#locationModal">
                             Check
@@ -654,7 +654,7 @@
                     <div class="modal fade" id="locationModal" tabindex="-1" aria-hidden="true">
                         <div class="modal-dialog modal-dialog-centered">
                             <div class="modal-content text-center p-3">
-                                <div class="modal-body">
+                                <div class="modal-body rent">
                                     <p class="fs-5">Your current location is not available for delivery. Please change
                                         location.</p>
                                 </div>
@@ -950,13 +950,39 @@
                                 <a href="#" class="btn btn-warning fw-bold">Add to Cart</a>
                             </div>
                         </div>
+
+                        <!-- Card 4 -->
+                        <div class="card position-relative" style="width: 18rem;">
+                            <div class="position-relative">
+                                <img src="../Images/Red Dress img.webp" class="card-img-top" alt="Wishlist image">
+                                <input type="checkbox" id="like3" class="d-none">
+                                <label for="like3" class="heart-icon position-absolute bottom-0 end-0 m-2">
+                                    <i class="bi bi-heart"></i>
+                                    <i class="bi bi-heart-fill text-danger"></i>
+                                </label>
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title text-start mb-1">Baby Princess - Dress Royality
+                                    - Red with white color</h5>
+                                <p class="card-text text-start mb-0">Price: &#8377;890</p>
+                                <p class="card-text text-start mb-0">Age: 0-12m, 3-4y, 4-5</p>
+                                <!-- Dress Color Choices -->
+                                <div class="d-flex align-items-center mb-2">
+                                    <div class="color-circle bg-warning"></div>
+                                    <div class="color-circle bg-dark"></div>
+                                    <div class="color-circle bg-primary"></div>
+                                </div>
+                                <a href="#" class="btn btn-warning fw-bold">Buy Now</a>
+                                <a href="#" class="btn btn-warning fw-bold">Add to Cart</a>
+                            </div>
+                        </div>
                     </div>
                 </div>
 
                 <!-- Slide 2 -->
                 <div class="carousel-item">
                     <div class="d-flex justify-content-center gap-3">
-                        <!-- Card 4 -->
+                        <!-- Card 5 -->
                         <div class="card position-relative" style="width: 18rem;">
                             <div class="position-relative">
                                 <img src="../Images/Wish 4.jpg" class="card-img-top" alt="Wishlist image">
@@ -982,7 +1008,7 @@
                             </div>
                         </div>
 
-                        <!-- Card 5 -->
+                        <!-- Card 6 -->
                         <div class="card position-relative" style="width: 18rem;">
                             <div class="position-relative">
                                 <img src="../Images/Wish 5.jpg" class="card-img-top" alt="Wishlist image">
@@ -1008,7 +1034,7 @@
                             </div>
                         </div>
 
-                        <!-- Card 6 -->
+                        <!-- Card 7 -->
                         <div class="card position-relative" style="width: 18rem;">
                             <div class="position-relative">
                                 <img src="../Images/Wish 6.jpg" class="card-img-top" alt="Wishlist image">
@@ -1021,6 +1047,32 @@
                             <div class="card-body">
                                 <h5 class="card-title text-start mb-1">Woven Half Puff Sleeves Ethnic Dress with Floral
                                     & Sequin Embroidery - Pink</h5>
+                                <p class="card-text text-start mb-0">Price: &#8377;1,699</p>
+                                <p class="card-text text-start mb-0">Age: 0-12m, 3-4y, 4-5</p>
+                                <!-- Dress Color Choices -->
+                                <div class="d-flex align-items-center mb-2">
+                                    <div class="color-circle bg-warning"></div>
+                                    <div class="color-circle bg-dark"></div>
+                                    <div class="color-circle bg-primary"></div>
+                                </div>
+                                <a href="#" class="btn btn-warning fw-bold">Buy Now</a>
+                                <a href="#" class="btn btn-warning fw-bold">Add to Cart</a>
+                            </div>
+                        </div>
+
+                        <!-- Card 8 -->
+                        <div class="card position-relative" style="width: 18rem;">
+                            <div class="position-relative">
+                                <img src="../Images/Boy Dress.webp" class="card-img-top" alt="Wishlist image">
+                                <input type="checkbox" id="like6" class="d-none">
+                                <label for="like6" class="heart-icon position-absolute bottom-0 end-0 m-2">
+                                    <i class="bi bi-heart"></i>
+                                    <i class="bi bi-heart-fill text-danger"></i>
+                                </label>
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title text-start mb-1">Trendy Plaid Shirt and Denim Baby Outset - Blue
+                                    With Red</h5>
                                 <p class="card-text text-start mb-0">Price: &#8377;1,699</p>
                                 <p class="card-text text-start mb-0">Age: 0-12m, 3-4y, 4-5</p>
                                 <!-- Dress Color Choices -->
@@ -1089,8 +1141,8 @@
                     </div>
                     <div class="col text-start mt-5 fw-bold">
                         <h5 class="mb-3 fw-bold">Social Media</h5>
-                        <i class="bi bi-facebook fs-2"></i> <i class="bi bi-instagram fs-2"></i> <i
-                            class="bi bi-twitter fs-2"></i> <i class="bi bi-youtube fs-2"></i>
+                        <i class="bi bi-facebook fs-3"></i> <i class="bi bi-instagram fs-3"></i> <i
+                            class="bi bi-twitter fs-3"></i> <i class="bi bi-youtube fs-3"></i>
                     </div>
                 </div>
             </div>
